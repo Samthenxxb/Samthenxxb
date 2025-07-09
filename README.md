@@ -1,7 +1,7 @@
 - 👋 Hi, I’m Adriel
-- 🌱 I’m currently learning Python, C, and C++
+- 🌱 I’m currently learning Python and C++
 - 😄 Pronouns: He/him
-- ⚡ Fun fact: I also play drums
+- ⚡ Fun fact: I also love playing drums when I'm free
 
 <!---
 Samthenxxb/Samthenxxb is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
