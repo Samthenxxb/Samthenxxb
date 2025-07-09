@@ -1,5 +1,5 @@
-- 👋 Hi, I’m @Samthenxxb
-- 🌱 I’m currently learning Python and C
+- 👋 Hi, I’m Adriel
+- 🌱 I’m currently learning Python, C, and C++
 - 😄 Pronouns: He/him
 - ⚡ Fun fact: I also play drums
 
