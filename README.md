@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Adriel
-- 🌱 I’m currently learning Python and C++
+- 🌱 I’m currently studying Embedded Systems and Hardware Architectures
 - 😄 Pronouns: He/him
 - ⚡ Fun fact: I also love playing drums when I'm free
 
